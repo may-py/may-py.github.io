@@ -455,6 +455,7 @@ a { color: var(--royal); }
   transition: transform .2s var(--ease), box-shadow .2s;
 }
 .fc-btn svg { width: 26px; height: 26px; fill: currentColor; }
+.fc-linkedin { background: #0A66C2; }
 .fc-facebook { background: #1877F2; }
 .fc-facebook svg { width: 30px; height: 30px; }
 .fc-messenger { background: radial-gradient(circle at 20% 100%, #0099FF 0%, #A033FF 60%, #FF5280 90%, #FF7061 100%); }
